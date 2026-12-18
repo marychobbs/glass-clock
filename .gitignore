@@ -1,0 +1,23 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ---- PyInstaller 打包产物 ----
+build/
+dist/
+*.spec
+
+# ---- 本地临时 / 系统文件 ----
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.suo
